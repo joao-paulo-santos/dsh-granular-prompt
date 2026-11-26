@@ -81,7 +81,7 @@ const openReplacements = async () => {
   const diffComp = findFn(padTree)
   hookIdx = 0
   const dj = JSON.stringify(diffComp.type(diffComp.props))
-  if (!dj.includes('adf-diffview-grid') || !dj.includes('adf-del')) throw new Error('grid: ' + dj.slice(0, 120))
+  if (!dj.includes('ddv-root') || !dj.includes('ddv-row-del')) throw new Error('grid: ' + dj.slice(0, 120))
   console.log('3. \u21C4 opens the pad in DIFF mode (real grid, red/green)')
   // close pad
   const closeBtn = find(padTree, (n) => n.type === 'button' && n.props['aria-label'] === 'Close scratch pad')
